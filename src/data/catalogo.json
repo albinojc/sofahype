@@ -158,7 +158,8 @@
       "Crime"
     ],
     "plataformas": [
-      "HBO Max"
+      "HBO Max",
+      "Netflix"
     ],
     "nota_sofahype": 91,
     "nota_critica": 89,
@@ -349,7 +350,7 @@
     ],
     "plataformas": [
       "HBO Max",
-      "Globoplay"
+      "Prime Video"
     ],
     "nota_sofahype": 92.5,
     "nota_critica": 94,
@@ -589,7 +590,8 @@
     ],
     "plataformas": [
       "Disney+",
-      "HBO Max"
+      "HBO Max",
+      "Prime Video"
     ],
     "nota_sofahype": 92,
     "nota_critica": 94,
@@ -1102,7 +1104,9 @@
       "Ação"
     ],
     "plataformas": [
-      "HBO Max"
+      "HBO Max",
+      "Prime Video",
+      "Disney+"
     ],
     "nota_sofahype": 91.5,
     "nota_critica": 95,
@@ -1708,11 +1712,9 @@
     "generos": [
       "Faroeste"
     ],
-    "plataformas": [
-      "Prime Video"
-    ],
-    "nota_sofahype": 92.5,
-    "nota_critica": 97,
+    "plataformas": [],
+    "nota_sofahype": 93.5,
+    "nota_critica": 99,
     "nota_publico": 88,
     "nota_tmdb": "8.5",
     "popularidade_tmdb": 26.3099,
@@ -1732,7 +1734,7 @@
     ],
     "fonte_dados": "TMDb",
     "status": "ativo",
-    "status_disponibilidade": "ativo",
+    "status_disponibilidade": "sem_plataforma_monitorada",
     "verificacao_disponibilidade": "verificado",
     "classificacao_etaria": "14",
     "classificacao_etaria_pais": "BR"
@@ -2827,8 +2829,7 @@
       "Aventura"
     ],
     "plataformas": [
-      "Disney+",
-      "Hulu"
+      "Disney+"
     ],
     "nota_sofahype": 91.5,
     "nota_critica": 100,
