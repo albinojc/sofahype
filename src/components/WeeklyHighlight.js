@@ -5,10 +5,12 @@ import { formatAvailabilityStart, formatScore, getFullCatalog, getHypometro, get
 import { weeklyHighlight, weeklyHighlights } from '../data/weeklyHighlight';
 
 function findConfiguredItem(catalog, config) {
+  const exactMatch = catalog.find((item) => item.slug === config.slug);
+  if (exactMatch) return exactMatch;
   const aliases = [config.slug, config.titulo, config.titulo_original, ...(config.aliases || [])].filter(Boolean);
   return catalog.find((item) => {
     const values = [item.slug, item.titulo, item.titulo_original, ...(item.aliases || [])].filter(Boolean);
-    return values.some((value) => aliases.some((alias) => slugify(value) === slugify(alias)));
+    return values.some((value) => slugify(value) && aliases.some((alias) => slugify(value) === slugify(alias)));
   });
 }
 

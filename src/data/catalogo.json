@@ -7913,37 +7913,36 @@
       "Thriller"
     ],
     "plataformas": [
-      "HBO Max"
+      "Netflix",
+      "Max"
     ],
-    "nota_sofahype": 73,
-    "nota_critica": null,
+    "nota_sofahype": 86,
+    "nota_critica": 97,
     "nota_publico": 75,
     "nota_tmdb": "7.5",
     "popularidade_tmdb": 37.7537,
     "duracao": "2h18",
-    "tag": "",
+    "tag": "Destaque da Semana",
     "poster_url": "https://image.tmdb.org/t/p/w500/v0Ljeti537c6cNKweuEN0iaU3x4.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/nAxGnGHOsfzufThz20zgmRwKur3.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
     "sinopse": "Dispostos a deixar suas vidas conturbadas para trás, irmãos gêmeos retornam à sua cidade natal para recomeçar suas vidas do zero, quando descobrem que um mal ainda maior está à espera deles para recebê-los de volta.",
     "experiencia": [
-      "Clima de medo",
-      "Tem sustos",
-      "Bem movimentado"
+      "Terror com vampiros, música e conflitos familiares."
     ],
     "ideal_para": [
-      "terror",
-      "ação e aventura"
+      "Quem gosta de terror sobrenatural e histórias de família sob ameaça."
     ],
     "talvez_nao_seja": [
-      "filme tranquilo",
-      "história parada"
+      "Uma sessão tranquila ou um filme para ver com crianças."
     ],
     "fonte_dados": "TMDb",
     "status": "ativo",
     "status_disponibilidade": "ativo",
     "verificacao_disponibilidade": "verificado",
     "classificacao_etaria": "16",
-    "classificacao_etaria_pais": "BR"
+    "classificacao_etaria_pais": "BR",
+    "data_lancamento": "2025-04-16",
+    "destaque_semana": false
   },
   {
     "id": "filme-858024",
@@ -115249,7 +115248,7 @@
     "verificacao_disponibilidade": "verificado",
     "classificacao_etaria": "L",
     "classificacao_etaria_pais": "BR",
-    "destaque_semana": true
+    "destaque_semana": false
   },
   {
     "id": "filme-1311031",
@@ -115293,5 +115292,208 @@
     "verificacao_disponibilidade": "verificado",
     "classificacao_etaria": "18",
     "classificacao_etaria_pais": "BR"
+  },
+  {
+    "id": "filme-1727734",
+    "slug": "ali-g-ken-e-eu",
+    "tmdb_id": 1727734,
+    "tipo": "filme",
+    "titulo": "Ali G: Ken é Eu?",
+    "titulo_original": "Ali G: Who Iz I?",
+    "ano": "2026",
+    "data_lancamento": "2026-10-22",
+    "generos": [
+      "Comédia"
+    ],
+    "plataformas": [
+      "Prime Video"
+    ],
+    "nota_sofahype": null,
+    "nota_critica": null,
+    "nota_publico": null,
+    "duracao": "1h29",
+    "tag": "Destaque da Semana",
+    "poster_url": "https://image.tmdb.org/t/p/w500/j835nBIlJp3nkYaf96z0bD4P8Ux.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/hJcGJLi34zE4RhzsiDR6f7pw50K.jpg",
+    "sinopse": "Depois de 20 anos \"curtindo, fumando e transando\", Ali G descobre que sua namorada, Me Julie, está grávida de oito meses. Com mais uma boca para alimentar, ele sai da loucura e vai à América retomar sua antiga glória… mas logo encontra adversários que irão ameaçar sua vida e a própria existência do seu filho.",
+    "experiencia": [
+      "Comédia com humor adulto e situações absurdas."
+    ],
+    "ideal_para": [
+      "Quem gosta do humor provocador de Sacha Baron Cohen."
+    ],
+    "talvez_nao_seja": [
+      "Uma comédia de humor inocente para ver com crianças."
+    ],
+    "fonte_dados": "TMDb",
+    "status": "ativo",
+    "status_disponibilidade": "ativo",
+    "verificacao_disponibilidade": "verificado",
+    "destaque_semana": false
+  },
+  {
+    "id": "filme-980477",
+    "slug": "ne-zha-2-o-renascer-da-alma",
+    "tmdb_id": 980477,
+    "tipo": "filme",
+    "titulo": "Ne Zha 2: O Renascer da Alma",
+    "titulo_original": "哪吒之魔童闹海",
+    "ano": "2025",
+    "data_lancamento": "2026-11-12",
+    "generos": [
+      "Animação",
+      "Ação",
+      "Fantasia",
+      "Aventura"
+    ],
+    "plataformas": [
+      "Netflix"
+    ],
+    "nota_sofahype": null,
+    "nota_critica": null,
+    "nota_publico": null,
+    "duracao": "2h24",
+    "tag": "Destaque da Semana",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wJnb4ikygiVuYLuvj4b4Jpvudn1.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/gd9kxeEEONj5SECs4GA8Ddn3czI.jpg",
+    "sinopse": "Após uma grande catástrofe, as almas de Ne Zha e Ao Bing são salvas, mas seus corpos enfrentam a ruína. Para lhes dar uma nova vida, Taiyi Zhenren recorre à mística lótus de sete cores em uma ousada tentativa de reconstruí-los e mudar seus destinos.",
+    "experiencia": [
+      "Animação de fantasia, ação e aventura."
+    ],
+    "ideal_para": [
+      "Quem gosta de batalhas fantásticas e já conhece o primeiro Ne Zha."
+    ],
+    "talvez_nao_seja": [
+      "Uma história sem fantasia ou uma sessão curtinha."
+    ],
+    "fonte_dados": "TMDb",
+    "status": "ativo",
+    "status_disponibilidade": "em_breve",
+    "verificacao_disponibilidade": "verificado",
+    "destaque_semana": false
+  },
+  {
+    "id": "filme-1146058",
+    "slug": "o-peixe-pout-pout",
+    "tmdb_id": 1146058,
+    "tipo": "filme",
+    "titulo": "O Peixe Pout-Pout",
+    "titulo_original": "The Pout-Pout Fish",
+    "ano": "2026",
+    "data_lancamento": "2026-01-01",
+    "generos": [
+      "Animação",
+      "Família",
+      "Aventura",
+      "Comédia"
+    ],
+    "plataformas": [
+      "Max"
+    ],
+    "nota_sofahype": null,
+    "nota_critica": null,
+    "nota_publico": null,
+    "duracao": "1h31",
+    "tag": "Destaque da Semana",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mXE05MCbdkuM0JjBj9OfmAF3mnn.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
+    "sinopse": "Vivendo em um naufrágio decadente, o Sr. Peixe um dia descobre um jovem dragão marinho hiperativo, Pip, que confundiu sua casa com um ferro-velho e roubou seus pertences. A discussão acalorada que se segue deixa as duas casas em ruínas. Mas há esperança! Embarcando em uma jornada aparentemente impossível em busca do mítico 'Brilho' para realizar um desejo, há apenas um problema: alguém mais está à caça...",
+    "experiencia": [
+      "Aventura animada no fundo do mar."
+    ],
+    "ideal_para": [
+      "Quem procura uma animação infantil com criaturas marinhas."
+    ],
+    "talvez_nao_seja": [
+      "Humor adulto ou uma história sem fantasia."
+    ],
+    "fonte_dados": "TMDb",
+    "status": "ativo",
+    "status_disponibilidade": "ativo",
+    "verificacao_disponibilidade": "verificado",
+    "destaque_semana": false
+  },
+  {
+    "id": "filme-969681",
+    "slug": "homem-aranha-um-novo-dia",
+    "tmdb_id": 969681,
+    "tipo": "filme",
+    "titulo": "Homem-Aranha: Um Novo Dia",
+    "titulo_original": "Spider-Man: Brand New Day",
+    "ano": "2026",
+    "data_lancamento": "2026-07-29",
+    "generos": [
+      "Ficção científica",
+      "Ação",
+      "Aventura"
+    ],
+    "plataformas": [
+      "Max"
+    ],
+    "nota_sofahype": null,
+    "nota_critica": 90,
+    "nota_publico": null,
+    "duracao": "2h23",
+    "tag": "Destaque da Semana",
+    "poster_url": "https://image.tmdb.org/t/p/w500/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "sinopse": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.",
+    "experiencia": [
+      "Ação de super-herói com conflitos pessoais."
+    ],
+    "ideal_para": [
+      "Quem acompanha o Homem-Aranha de Tom Holland e já viu Sem Volta Para Casa."
+    ],
+    "talvez_nao_seja": [
+      "Uma história sem ligação com os filmes anteriores."
+    ],
+    "fonte_dados": "TMDb",
+    "status": "ativo",
+    "status_disponibilidade": "ativo",
+    "verificacao_disponibilidade": "verificado",
+    "classificacao_etaria": "12",
+    "classificacao_etaria_pais": "BR",
+    "destaque_semana": true
+  },
+  {
+    "id": "filme-1339713",
+    "slug": "obsessao",
+    "tmdb_id": 1339713,
+    "tipo": "filme",
+    "titulo": "Obsessão",
+    "titulo_original": "Obsession",
+    "ano": "2026",
+    "data_lancamento": "2026-05-13",
+    "generos": [
+      "Terror",
+      "Thriller"
+    ],
+    "plataformas": [
+      "Prime Video"
+    ],
+    "nota_sofahype": 85.5,
+    "nota_critica": 93,
+    "nota_publico": 78,
+    "duracao": "1h49",
+    "tag": "Destaque da Semana",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yhtt7IdzjJ6Vwh1AcG54QFYPtwf.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+    "sinopse": "Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre que a consequência é sinistra.",
+    "experiencia": [
+      "Terror sobrenatural e um desejo com consequências sinistras."
+    ],
+    "ideal_para": [
+      "Quem gosta de terror sobre maldições e escolhas que dão errado."
+    ],
+    "talvez_nao_seja": [
+      "Romance leve ou um filme para relaxar."
+    ],
+    "fonte_dados": "TMDb",
+    "status": "ativo",
+    "status_disponibilidade": "ativo",
+    "verificacao_disponibilidade": "verificado",
+    "classificacao_etaria": "18",
+    "classificacao_etaria_pais": "BR",
+    "destaque_semana": false
   }
 ]

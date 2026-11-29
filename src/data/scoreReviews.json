@@ -730,5 +730,29 @@
     "nota_sofahype": 77.5,
     "rotten_tomatoes": "https://www.rottentomatoes.com/tv/american_horror_story",
     "imdb": "https://www.imdb.com/title/tt1844624/"
+  },
+  {
+    "id": "filme-1339713",
+    "titulo": "Obsessão",
+    "ano": "2026",
+    "tipo": "filme",
+    "verificado_em": "2026-11-29",
+    "nota_critica": 93,
+    "nota_publico": 78,
+    "nota_sofahype": 85.5,
+    "rotten_tomatoes": "https://www.rottentomatoes.com/m/obsession_2025",
+    "imdb": "https://www.imdb.com/title/tt37287335/"
+  },
+  {
+    "id": "filme-1233413",
+    "titulo": "Pecadores",
+    "ano": "2025",
+    "tipo": "filme",
+    "verificado_em": "2026-11-29",
+    "nota_critica": 97,
+    "nota_publico": 75,
+    "nota_sofahype": 86,
+    "rotten_tomatoes": "https://www.rottentomatoes.com/m/sinners_2025",
+    "imdb": "https://www.imdb.com/title/tt31193180/"
   }
 ]
